@@ -1,0 +1,13 @@
+openai==1.51.0
+fastapi==0.115.0
+uvicorn==0.32.0
+google-auth==2.29.0
+google-api-python-client==2.127.0
+api4jenkins==2.0.0
+httpx==0.27.2
+redis==5.1.1
+python-dotenv==1.0.1
+pydantic==2.9.2
+pydantic-settings==2.5.2
+tenacity==9.0.0
+structlog==24.4.0

@@ -1,0 +1,36 @@
+# ============================================================
+#  Jenkins GChat Agent — EC2 + Service Account
+# ============================================================
+
+# ── JENKINS ─────────────────────────────────────────────────
+JENKINS_URL=
+JENKINS_USER=
+JENKINS_API_TOKEN=
+JENKINS_CRUMB_ENABLED=true
+
+# ── GOOGLE CHAT ──────────────────────────────────────────────
+GCHAT_BOT_NAME=JenkinsBot
+# Path to service account JSON key file (see SETUP_GUIDE.md)
+GCHAT_SERVICE_ACCOUNT_FILE=service-account.json
+# Space IDs from Google Chat URL (empty = all spaces allowed)
+GCHAT_ALLOWED_SPACES=
+# Admin emails who can run fix/stop (empty = everyone)
+GCHAT_ALLOWED_USERS=
+
+# ── GROQ ─────────────────────────────────────────────────────
+GROQ_API_KEY=
+GROQ_MODEL=
+
+# ── REDIS ────────────────────────────────────────────────────
+REDIS_URL=redis://redis:6379/0
+REDIS_TTL_SECONDS=3600
+
+# ── APP ──────────────────────────────────────────────────────
+APP_HOST=0.0.0.0
+APP_PORT=3000
+LOG_LEVEL=INFO
+ENVIRONMENT=production
+
+# ── SECURITY ─────────────────────────────────────────────────
+MAX_LOG_LINES=500
+JOB_TIMEOUT_SECONDS=3600
